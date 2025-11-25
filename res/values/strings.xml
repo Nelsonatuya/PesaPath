@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">PesaPath</string>
+    <string name="goal_days_remaining">Due: %1$d days</string>
+    <string name="goal_completed">Completed!</string>
+    <string name="goal_overdue">OVERDUE</string>
+    * **Drawable Placeholders:** You need placeholders for:
+    * `ic_savings_piggybank` (for the empty state)
+    * `ic_add_white` (for the FAB)
+    * `ic_calendar` (for the date picker input)
+    <string name="savings_summary_empty">You have no active savings goals. Tap + to set one up!</string>
+    <!-- Note: %1$d is for the count, %2$s is for the formatted currency total -->
+    <string name="savings_summary_active">You are actively saving for %1$d goal(s) with a total target of %2$s.</string>
+</resources>

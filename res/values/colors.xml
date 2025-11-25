@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="purple_500">#667eea</color> <!-- Indigo-like -->
+    <color name="purple_700">#764ba2</color> <!-- Darker purple -->
+    <color name="teal_700">#018786</color>
+    <color name="holo_green_dark"  > #ff669900</color>
+    <color name="red">#E71608</color>
+    <color name="orange">#FF9800</color>
+    <color name="green">#4CAF50</color>
+    <color name="color_1">#EF5350</color> <!-- Red -->
+    <color name="color_2">#42A5F5</color> <!-- Blue -->
+    <color name="color_3">#66BB6A</color> <!-- Green -->
+    <color name="color_4">#FFCA28</color> <!-- Yellow -->
+    <color name="color_5">#AB47BC</color> <!-- Purple -->
+    <color name="color_6">#26A69A</color> <!-- Teal -->
+    <color name="color_7">#78909C</color> <!-- Blue Grey -->
+    <color name="color_8">#FFEE58</color> <!-- Amber -->
+</resources>
